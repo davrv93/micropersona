@@ -1,0 +1,11 @@
+{
+  "name": "micropersona",
+  "private": true,
+  "type": "module",
+  "description": "Simulador de entrevistas con un personaje sintético que escucha, piensa y habla en tu navegador, sin servidores de IA.",
+  "scripts": {
+    "iniciar": "node micro-persona/herramientas/preparar.mjs && node micro-persona/herramientas/servir.mjs 8170",
+    "test": "node --test micro-persona/tests/unit/*.test.mjs",
+    "preparar": "node micro-persona/herramientas/preparar.mjs"
+  }
+}

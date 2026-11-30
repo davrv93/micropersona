@@ -1,0 +1,6 @@
+node_modules/
+trabajo/
+modelos/
+.DS_Store
+*.log
+micro-persona/vendor/transformers/transformers.web.min.js

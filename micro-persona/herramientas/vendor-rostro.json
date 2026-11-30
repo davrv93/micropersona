@@ -1,0 +1,10 @@
+[
+  ["trabajo/pkgs/tasks-vision/package/vision_bundle.mjs", "mediapipe/vision_bundle.mjs"],
+  ["trabajo/pkgs/tasks-vision/package/wasm/vision_wasm_internal.js", "mediapipe/wasm/vision_wasm_internal.js"],
+  ["trabajo/pkgs/tasks-vision/package/wasm/vision_wasm_internal.wasm", "mediapipe/wasm/vision_wasm_internal.wasm"],
+  ["trabajo/pkgs/tasks-vision/package/README.md", "mediapipe/README-licencia-Apache-2.0.md"],
+  ["trabajo/pkgs/tasks-vision/package/package.json", "mediapipe/package.json"],
+  ["trabajo/pkgs/delaunator/d/package/delaunator.min.js", "delaunator/delaunator.min.js"],
+  ["trabajo/pkgs/delaunator/d/package/LICENSE", "delaunator/LICENSE"],
+  ["trabajo/pkgs/delaunator/r/package/LICENSE", "delaunator/LICENSE-robust-predicates"]
+]

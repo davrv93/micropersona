@@ -1,0 +1,97 @@
+[
+  {
+    "archivo": "wllama/index.js",
+    "bytes": 196172,
+    "sha256": "062c3fbaa266dea3ee991c699c176c21cf22e7199b0cac6481182b8708fc703b"
+  },
+  {
+    "archivo": "wllama/wllama.wasm",
+    "bytes": 10838652,
+    "sha256": "b012436a101ede8c877f2d26644c3181429d4fb8da4fd90c356110d86bfd74a6"
+  },
+  {
+    "archivo": "wllama/LICENCE",
+    "bytes": 1071,
+    "sha256": "5866e3bd7e3cbd3f7c8bea6efd8a1e7fa7cc8de68c30f428aff7c6584a0fb720"
+  },
+  {
+    "archivo": "ort/ort.wasm.min.mjs",
+    "bytes": 53725,
+    "sha256": "c21d9c326d453a4a61398270c804d5979e118540597cb0c07f7b3d64e6098234"
+  },
+  {
+    "archivo": "ort/ort-wasm-simd-threaded.mjs",
+    "bytes": 24738,
+    "sha256": "30ed0b5cd1182ede931fea448afb567d4dc705ec957af09f108a2be5f770dac3"
+  },
+  {
+    "archivo": "ort/ort-wasm-simd-threaded.wasm",
+    "bytes": 14848852,
+    "sha256": "4b884c203b0fa48d057be3332c65513ff85aa3c5bddd6946acc0fab7ecda001d"
+  },
+  {
+    "archivo": "ort/README-licencia-MIT.md",
+    "bytes": 5284,
+    "sha256": "3089f92ffb02d63365f05d870df5c6ac9bbaed096943b5b4fe55afd9b7a624f8"
+  },
+  {
+    "archivo": "shout/shout.wasm.js",
+    "bytes": 1547886,
+    "sha256": "e6aaa9c243013518393410d48a8930c9b98b17719baafb4dfd307a6ff9c45866"
+  },
+  {
+    "archivo": "shout/LICENSE",
+    "bytes": 1062,
+    "sha256": "42715490d199060fa62131168181a70c2c80f4273320d582420a2bcb2b653088"
+  },
+  {
+    "archivo": "transformers/transformers.web.min.js",
+    "bytes": 456110,
+    "sha256": "ecaf2c7dce4bcbe882d1ec6e67c2f537720e0e47169e5f7e60f2c019fba91682"
+  },
+  {
+    "archivo": "transformers/LICENSE",
+    "bytes": 11358,
+    "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30"
+  },
+  {
+    "archivo": "mediapipe/vision_bundle.mjs",
+    "bytes": 137735,
+    "sha256": "40f4123dfcd75cfa58add046919cc6f52fde66f009ff582997c09ba54c6ba27c"
+  },
+  {
+    "archivo": "mediapipe/wasm/vision_wasm_internal.js",
+    "bytes": 204284,
+    "sha256": "4a97e2520ba506c680ecd6ba6acfb146888afa0e2746d57f205352bc6ebb82eb"
+  },
+  {
+    "archivo": "mediapipe/wasm/vision_wasm_internal.wasm",
+    "bytes": 9574032,
+    "sha256": "f00ec4731faa23b3e714d00e88d4d10e2df5c0a427d3a2b4ae6e3526fdd14ef7"
+  },
+  {
+    "archivo": "mediapipe/README-licencia-Apache-2.0.md",
+    "bytes": 8937,
+    "sha256": "7ba4e6e531c8a158020d545025024ab636e0e54bbcdd01dbc37b618506ef3d2e"
+  },
+  {
+    "archivo": "mediapipe/package.json",
+    "bytes": 592,
+    "sha256": "18e96c370b666f1f6b096c96255f19a4750522d207cff5dc721aeb4c4e4da701"
+  },
+  {
+    "archivo": "delaunator/delaunator.min.js",
+    "bytes": 7752,
+    "sha256": "56f3e7c17ce43168756f905293d5b71f5dbe19d5b9b58b02b1207adb7e25f15a"
+  },
+  {
+    "archivo": "delaunator/LICENSE",
+    "bytes": 738,
+    "sha256": "b8878372a0d7d1c303f48659ddbd6881807cd2196e4af2f548d8da0c0f7c4d71"
+  },
+  {
+    "archivo": "delaunator/LICENSE-robust-predicates",
+    "bytes": 1210,
+    "sha256": "88d9b4eb60579c191ec391ca04c16130572d7eedc4a86daa58bf28c6e14c9bcd"
+  }
+]

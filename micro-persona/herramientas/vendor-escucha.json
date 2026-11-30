@@ -1,0 +1,6 @@
+[
+  ["trabajo/pkgs/shout/package/src/shout/shout.wasm.js", "shout/shout.wasm.js"],
+  ["trabajo/pkgs/shout/package/LICENSE", "shout/LICENSE"],
+  ["trabajo/pkgs/transformers/package/dist/transformers.web.min.js", "transformers/transformers.web.min.js"],
+  ["trabajo/pkgs/transformers/package/LICENSE", "transformers/LICENSE"]
+]

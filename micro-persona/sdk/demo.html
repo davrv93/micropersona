@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>MicroPersona SDK · demo</title>
+<style>
+  body { font: 15px/1.5 system-ui, sans-serif; margin: 0; padding: 16px; background: #f5f4f0; color: #1b1d21; }
+  @media (prefers-color-scheme: dark) { body { background: #0e1012; color: #ecebe7; } }
+  main { max-width: 560px; margin: 0 auto; display: grid; gap: 10px; }
+  canvas { width: 100%; aspect-ratio: 1; border-radius: 20px; background: #000; }
+  form { display: flex; gap: 8px; } input { flex: 1; padding: 8px; border-radius: 10px; border: 1px solid #999; }
+  button { padding: 8px 14px; border-radius: 10px; border: 0; background: #0f6e6a; color: #fff; }
+  #estado, #log { font-size: 13px; opacity: .8; } #log { white-space: pre-wrap; max-height: 30vh; overflow: auto; }
+</style>
+</head>
+<body>
+<main>
+  <button id="empezar">Empezar entrevista con Daniel (personaje sintético)</button>
+  <canvas id="lienzo" width="512" height="512"></canvas>
+  <div id="estado">—</div>
+  <form id="f"><input id="t" placeholder="Escribe una pregunta" disabled><button disabled id="b">Enviar</button><button type="button" id="i" disabled>Interrumpir</button></form>
+  <div id="log"></div>
+</main>
+<script type="module">
+// Uso mínimo del SDK (§27): crear, cargar un personaje, montar, preparar, entrevistar, interrumpir.
+import { MicroPersona } from './micropersona.js';
+const $ = (id) => document.getElementById(id);
+const log = (s) => { $('log').textContent += s + '\n'; };
+const mp = await MicroPersona.create({ backend: 'wasm', device: 'cpu', language: 'es' });
+mp.on('state:changed', (d) => ($('estado').textContent = `${d.indicador} · ${mp.provider}`));
+mp.on('progress', (l) => ($('estado').textContent = l.map((r) => `${r.nombre}: ${r.estado}${r.total ? ` ${Math.round((r.loaded / r.total) * 100)} %` : ''}`).join(' · ')));
+mp.on('response:sentence', (d) => log(`Daniel: ${d.texto}`));
+mp.on('speech:start', () => log('(empieza a hablar)'));
+mp.on('interrupted', (d) => log(`(interrumpido en ${d.latenciaMs.toFixed(1)} ms)`));
+mp.on('error', (d) => log(`Error: ${d.mensaje}`));
+$('empezar').onclick = async () => {
+  $('empezar').disabled = true;
+  mp.unlockAudio();                                   // dentro del clic
+  await mp.loadCharacter('persona-001');
+  await mp.mount($('lienzo'));
+  await mp.prepare();
+  await mp.startInterview({ mode: 'profesional', topic: 'Ingeniería de software', input: ['text'], streaming: true });
+  for (const x of ['t', 'b', 'i']) $(x).disabled = false;
+};
+$('f').onsubmit = (e) => { e.preventDefault(); const t = $('t').value.trim(); if (!t) return; log(`Tú: ${t}`); $('t').value = ''; mp.send(t); };
+$('i').onclick = () => mp.interrupt();
+</script>
+</body>
+</html>
